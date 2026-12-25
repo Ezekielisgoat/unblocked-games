@@ -1,1 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unblocked Arcade</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🎮 <span>Unblocked</span>Arcade</div>
+    <input
+      type="text"
+      id="searchInput"
+      class="search-bar"
+      placeholder="Search games..."
+      autocomplete="off"
+    />
+  </header>
 
+  <main class="container">
+    <div id="categoryBar" class="category-bar"></div>
+    <div id="gamesGrid" class="games-grid"></div>
+    <p id="emptyState" class="empty-state hidden">No games found matching your search.</p>
+  </main>
+
+  <!-- Game Player Modal -->
+  <div id="playerModal" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modalTitle">Game Title</h2>
+        <div class="modal-controls">
+          <button id="reloadBtn" title="Reload Game">↻ Reload</button>
+          <button id="fullscreenBtn" title="Fullscreen">⛶ Fullscreen</button>
+          <button id="closeBtn" class="close-btn" title="Close">✕ Close</button>
+        </div>
+      </div>
+      <div class="iframe-wrapper">
+        <iframe
+          id="gameIframe"
+          src=""
+          allow="fullscreen; autoplay; gamepad"
+          sandbox="allow-scripts allow-same-origin allow-forms allow-pointer-lock allow-popups"
+          frameborder="0"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Unblocked Arcade &mdash; Static HTML, CSS, JS &amp; JSON</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
